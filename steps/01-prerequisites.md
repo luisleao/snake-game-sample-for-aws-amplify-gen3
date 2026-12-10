@@ -6,7 +6,7 @@ Neste workshop **não é necessário instalar Docker**. Todo o build e o banco d
 
 ## Conta AWS (free tier)
 
-Crie sua conta AWS com a nova experiência de sign up através [desse link](https://signin.aws.amazon.com/signup?request_type=builderId&trk=4c2f66ff-5d75-4a07-aa36-eb6219a429db&sc_channel=el).
+Crie sua conta AWS com a nova experiência de sign up através [desse link](https://signin.aws.amazon.com/signup?request_type=builderId&trk=6ac81577-2c30-4287-a906-3e10c4cf7625&sc_channel=el).
 
 Crie sua conta utilizando um email ou use uma das opções de login social (Google, Github, Apple ou Amazon). Ao criar uma conta com um email nunca antes usado na AWS, você estará automaticamente dentro do Free Tier e ganhará 100 dólares em créditos para usar em até 6 meses. Você pode ganhar até mais 100 dólares em créditos ao completar atividades na sua conta.
 
@@ -14,7 +14,7 @@ Tudo o que faremos no workshop cabe no plano gratuito do AWS Amplify. Falaremos 
 
 ## Assistente de IA
 
-Use o assistente de IA de sua preferência. Se ainda não tiver um, recomendamos o Kiro CLI, que você pode baixar e instalar com [esse link](https://kiro.dev/?trk=4c2f66ff-5d75-4a07-aa36-eb6219a429db&sc_channel=el).
+Use o assistente de IA de sua preferência. Se ainda não tiver um, recomendamos o Kiro CLI, que você pode baixar e instalar com [esse link](https://kiro.dev/?trk=6ac81577-2c30-4287-a906-3e10c4cf7625&sc_channel=el).
 
 ## AWS CLI (versão mais recente)
 
